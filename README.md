@@ -8,6 +8,12 @@
 
 후쿠오카에서 진행한 한일 공동 창업 프로젝트의 기획, 고객 검증 기록, 발표 화면을 모았습니다. 日本語版では、企画の背景、検証結果、発表資料を日本語でご覧いただけます。
 
+## iPhone에서 베타 체험하기
+
+한일 공동 프로젝트 LuckyTag의 iOS 베타를 공개했습니다. TestFlight에 표시되는 앱 이름은 **iTag for Hackathon 26**입니다. iPhone에 TestFlight를 설치한 뒤 초대 링크를 열어 앱을 체험해 보세요.
+
+[아이태그 베타 열기 · TestFlight](https://testflight.apple.com/join/QHFnUxAD)
+
 ## 지키기 → 찾기 → 묻기
 
 | 지키기 | 찾기 | 묻기 |

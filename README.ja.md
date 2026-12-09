@@ -8,6 +8,12 @@
 
 福岡で行われた日韓合同の起業プログラムで、第3班が取り組んだ企画、ユーザー検証、発表時の画面を紹介します。
 
+## iPhoneでベータ版を試す
+
+日韓合同プロジェクト「LuckyTag」のiOSベータ版を公開しました。TestFlightでのアプリ名は **iTag for Hackathon 26** です。iPhoneにTestFlightをインストールし、招待リンクを開くとお試しいただけます。
+
+[TestFlightでベータ版を開く](https://testflight.apple.com/join/QHFnUxAD)
+
 ## 守る → 探す → 問い合わせる
 
 | 守る | 探す | 問い合わせる |
