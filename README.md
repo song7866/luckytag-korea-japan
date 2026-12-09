@@ -39,7 +39,7 @@
 
 | 자료 | 내용 |
 | --- | --- |
-| [LuckyTag 팀 발표 · 한국어·일본어](presentation/LuckyTag-KO-JA.pdf) | 원본 2~5장과 7~10장 발췌. 분실 뒤의 행동, 제안한 앱, 대상 사용자, 태그 원가와 판매가 가정, 확장 계획 |
+| [LuckyTag 팀 발표 · 한국어·일본어](presentation/LuckyTag-KO-JA.pdf) | 원본 2–5장과 7–10장 발췌. 분실 뒤의 행동, 제안한 앱, 대상 사용자, 태그 원가와 판매가 가정, 확장 계획 |
 | [고객 검증 · 한국어·日本語](research/validation.md) | 6명 비교 기록, 성공 기준, 기기 연동과 수요 검증 계획 |
 | [첫생활 · 유학생 정착 기획](research/settlement.md) | 같은 폴더에 보관된 별도 기획과 7인 설문 요약. 한일 병기 [사업계획서](research/Lucky-Beam-KO-JA.pdf) 포함 |
 
